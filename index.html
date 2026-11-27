@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="labyrinth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Munther Abdellatif · Full Stack Developer</title>
+  <meta name="description" content="Full Stack Developer in Amman, Jordan. Node.js, NestJS and Angular. Follow one request through my work.">
+  <meta property="og:title" content="Munther Abdellatif · Full Stack Developer">
+  <meta property="og:description" content="Follow one request through my work: Node.js, NestJS and Angular.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2319282f'/%3E%3Cpath d='M7 8h18v8H7v8h18' fill='none' stroke='%23d3eca7' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#client">MA<span>/</span>api</a>
+    <p class="request-line" aria-live="polite">
+      <span class="method">GET</span>
+      <span id="request-path">/client</span>
+      <span class="status" id="request-status">200 OK</span>
+    </p>
+    <div class="tools">
+      <button type="button" id="view-toggle" class="chip" aria-pressed="false">Plain view</button>
+      <button type="button" id="theme-toggle" class="chip" aria-label="Change color theme">Theme</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <div id="world">
+      <svg class="route" viewBox="0 0 300 300" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M50 94 H250 V294 H150"/>
+      </svg>
+
+      <!-- 1 -->
+      <section class="room" id="room-client" data-route="client" data-x="0" data-y="0" data-label="Client">
+        <div class="inner hero">
+          <div>
+            <p class="eyebrow">The client · Amman, Jordan</p>
+            <h1>Munther<br>Abdellatif</h1>
+            <p class="role">Full Stack Developer</p>
+            <p class="lead">Strong on the backend with <b>Node.js</b> and <b>NestJS</b>, solid on the frontend with <b>Angular</b>. This site is one request travelling through my work.</p>
+            <div class="actions">
+              <a class="btn primary" href="#gateway">Send request <span aria-hidden="true">→</span></a>
+              <a class="btn" href="#response">Skip to contact</a>
+            </div>
+          </div>
+          <figure class="portrait">
+            <img src="assets/me.jpg" alt="Portrait of Munther Abdellatif" width="400" height="400">
+          </figure>
+        </div>
+      </section>
+
+      <!-- 2 -->
+      <section class="room" id="room-gateway" data-route="gateway" data-x="1" data-y="0" data-label="Gateway">
+        <div class="inner">
+          <p class="eyebrow">The gateway · About me</p>
+          <h2>I modernize backends and keep them fast.</h2>
+          <p class="lead">I design and optimize RESTful APIs, build interactive dashboards and dynamic interfaces, and care about clean, maintainable code that holds up in production.</p>
+
+          <div class="refactor" data-state="after">
+            <div class="refactor-head">
+              <p>A recent revamp at Aspire: Apigee → NestJS</p>
+              <div class="switch" role="group" aria-label="Compare architecture">
+                <button type="button" data-view="before" aria-pressed="false">Before</button>
+                <button type="button" data-view="after" aria-pressed="true">After</button>
+              </div>
+            </div>
+            <ol class="pipeline view-before">
+              <li><b>Client</b></li>
+              <li class="hot"><b>Apigee</b><span>gateway + business logic</span></li>
+              <li><b>Services</b></li>
+            </ol>
+            <ol class="pipeline view-after">
+              <li><b>Client</b></li>
+              <li class="hot"><b>NestJS</b><span>modules · services · secure proxy · routing</span></li>
+              <li><b>Services</b></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 -->
+      <section class="room" id="room-modules" data-route="modules" data-x="2" data-y="0" data-label="Modules">
+        <div class="inner">
+          <p class="eyebrow">The modules · Skills</p>
+          <h2><code>@Module</code> imports</h2>
+          <div class="modules">
+            <article><h3>LanguagesModule</h3><ul><li>JavaScript</li><li>TypeScript</li><li>Node.js</li><li>NestJS</li><li>Angular</li></ul></article>
+            <article><h3>BackendModule</h3><ul><li>REST APIs</li><li>API Proxying</li><li>Authentication</li><li>Caching</li><li>Cron Jobs</li><li>Performance Optimization</li></ul></article>
+            <article><h3>DataModule</h3><ul><li>SQL</li><li>PostgreSQL</li><li>MySQL</li></ul></article>
+            <article><h3>WebModule</h3><ul><li>HTML</li><li>CSS</li><li>Sass</li><li>Bootstrap</li><li>Tailwind</li></ul></article>
+            <article><h3>OpsModule</h3><ul><li>New Relic</li><li>Argo CD</li><li>Git</li><li>GitHub</li><li>Bitbucket</li><li>Jira</li><li>Trello</li><li>Figma</li></ul></article>
+            <article><h3>CoreModule</h3><ul><li>OOP</li><li>Algorithms</li><li>Problem Solving</li><li>Agile / Scrum</li><li>Communication</li></ul></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 -->
+      <section class="room" id="room-services" data-route="services" data-x="2" data-y="1" data-label="Services">
+        <div class="inner">
+          <p class="eyebrow">The service layer · Experience</p>
+          <h2>Career trace</h2>
+          <ol class="trace">
+            <li>
+              <div class="span-bar" style="--start:72%; --size:28%"></div>
+              <header><h3>Backend Developer <small>Revamp Project</small></h3><p>Aspire · Amman · 2025 – Present</p></header>
+              <ul>
+                <li>Migrated business logic from Apigee to a NestJS backend.</li>
+                <li>Refactored gateway logic into structured NestJS modules and services.</li>
+                <li>Implemented secure proxy integrations and backend routing.</li>
+                <li>Developed and tested APIs for stability and correctness.</li>
+                <li>Reviewed peers' code through GitHub pull requests.</li>
+                <li>Fixed bugs and security issues, and supported production releases.</li>
+                <li>Monitored performance with New Relic and optimized slow endpoints.</li>
+              </ul>
+            </li>
+            <li>
+              <div class="span-bar" style="--start:25%; --size:47%"></div>
+              <header><h3>Full Stack Developer</h3><p>Smart Charging Technologies · Amman · 04/2023 – 08/2025</p></header>
+              <ul>
+                <li>Built scalable frontends with Angular, TypeScript and Sass.</li>
+                <li>Built dashboards with interactive charts, data tables and scheduling.</li>
+                <li>Shipped features end to end: UI, APIs and database changes.</li>
+                <li>Designed REST APIs with Node.js and NestJS, with Jest unit tests.</li>
+                <li>Improved performance with cron jobs and caching.</li>
+                <li>Fixed production issues with QA and product teams in Agile.</li>
+              </ul>
+            </li>
+            <li>
+              <div class="span-bar" style="--start:0%; --size:25%"></div>
+              <header><h3>Full Stack Developer</h3><p>SociumTech · 01/2022 – 04/2023</p></header>
+              <ul>
+                <li>Contributed to responsive designs with HTML, CSS, Bootstrap and Material UI.</li>
+                <li>Built client-side features with JavaScript, TypeScript, jQuery and React.</li>
+                <li>Worked on Ruby on Rails backends with PostgreSQL and MySQL.</li>
+                <li>Coordinated tasks in Jira and Trello.</li>
+              </ul>
+            </li>
+          </ol>
+          <div class="education">
+            <h3>Education</h3>
+            <p><b>B.Sc. Electrical Engineering</b>, Al-Balqa' Applied University · 2017 · GPA 3.58 (Very Good)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 -->
+      <section class="room" id="room-projects" data-route="projects" data-x="2" data-y="2" data-label="Projects">
+        <div class="inner">
+          <p class="eyebrow">The data layer · Personal projects</p>
+          <h2>Two things I'm building now</h2>
+          <div class="projects">
+            <article class="project">
+              <a href="https://kama-nazala.web.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="assets/kama-nazala.jpg" alt="" loading="lazy">
+              </a>
+              <div class="project-body">
+                <p class="tag">In development</p>
+                <h3>Kama Nazala <bdi lang="ar">كما نَزَل</bdi></h3>
+                <p>An Arabic platform documenting the chains of transmission (isnad) of the Quran, with an interactive reader tree, a historical atlas of recitations on a timeline, reader biographies and a directory of certified teachers.</p>
+                <a class="btn" href="https://kama-nazala.web.app/" target="_blank" rel="noopener">Open live site ↗</a>
+              </div>
+            </article>
+            <article class="project">
+              <a href="https://praying-heart-app.web.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="assets/praying-heart.jpg" alt="" loading="lazy">
+              </a>
+              <div class="project-body">
+                <p class="tag">Android beta · In development</p>
+                <h3>Praying Heart <bdi lang="ar">قلب يصلي</bdi></h3>
+                <p>A gentle prayer companion: log a prayer in one tap, notice what distracts you, and review your week. It has home screen widgets, Arabic and English, light and dark modes, and keeps your log on your device.</p>
+                <a class="btn" href="https://praying-heart-app.web.app/" target="_blank" rel="noopener">Visit app page ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6 -->
+      <section class="room" id="room-response" data-route="response" data-x="1" data-y="2" data-label="Response">
+        <div class="inner response">
+          <p class="eyebrow">The response · Contact</p>
+          <h2><span class="ok">200 OK</span> Let's talk.</h2>
+          <p class="lead">You made it through the whole request. If you need someone to build or modernize an API, or ship a feature end to end, send me a message.</p>
+          <pre class="json" aria-label="Contact details"><code>{
+  "name": "Munther Abdellatif",
+  "location": "Amman, Jordan",
+  "email": "<a href="mailto:monthersaleh366@gmail.com">monthersaleh366@gmail.com</a>",
+  "linkedin": "<a href="https://www.linkedin.com/in/monther-abdellatif-641b35148" target="_blank" rel="noopener">monther-abdellatif</a>",
+  "github": "<a href="https://github.com/muntherabdellatif" target="_blank" rel="noopener">muntherabdellatif</a>"
+}</code></pre>
+          <div class="actions">
+            <button type="button" class="btn primary" id="copy-email" data-email="monthersaleh366@gmail.com">Copy email</button>
+            <a class="btn" href="#client">New request ↺</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <nav class="maze" aria-label="Site map">
+    <div class="maze-grid" id="maze-grid">
+      <span class="packet" id="packet" aria-hidden="true"></span>
+    </div>
+    <p id="maze-label">Client · 1/6</p>
+  </nav>
+
+  <div class="pager">
+    <button type="button" id="prev" aria-label="Previous room">Back</button>
+    <button type="button" id="next" class="primary">Next</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
